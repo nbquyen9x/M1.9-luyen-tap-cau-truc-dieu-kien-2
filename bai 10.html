@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>bài 10</title>
+</head>
+<body>
+
+<h2>chương trình tính số điện</h2>
+
+<script>
+  let sodien = +prompt("nhập số điện bạn dùng: ")
+  let tongtien = 0;
+
+  if (sodien <= 50) {
+    tongtien = sodien * 1600;
+  } else if (sodien <= 100) {
+    tongtien = (50 * 1600) + (sodien - 50) * 1700;
+  } else {
+    tongtien = (50 * 1600) + (100 * 1700) + (sodien - 150) * 1800;
+  }
+
+  alert("Tổng tiền điện của bạn là: " + tongtien + "VNĐ");
+
+
+
+</script>
+
+
+
+</body>
+</html>
